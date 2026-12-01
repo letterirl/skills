@@ -77,7 +77,7 @@ token instead:
      the Letter IRL website, check the mail, pay if needed, and press Send.
 6. **Afterwards**, `get_order_status` or `list_orders` reports where the mail is.
 
-Only say mail was sent when the server says so. A draft lasts 24 hours; make a new preview if one
+Only say mail was sent when the server says so. A draft lasts 3 days; make a new preview if one
 has expired.
 
 `get_started` returns an overview and example requests, and is a good first call for a new user.
